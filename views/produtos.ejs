@@ -1,0 +1,17 @@
+<h1>PRODUTOS</h1>
+<div class="container">
+    <a href="/">Voltar para pagina inicial</a>
+    <div class="container">
+            <ul>
+                <li>
+                    <% produtos.forEach(produtos => { %>
+                        <h1><%= produtos.nome %></h1>
+                        <h1><%= produtos.preco %></h1><hr>
+                        <a href="/produtos/editar/<%= produtos.id%>">Editar</a>
+                        <br>
+                        <a href="/produtos/delete/<%= produtos.id%>">Excluir</a>
+                    <% }) %>
+                </li>
+            </ul>
+    </div>
+</div>

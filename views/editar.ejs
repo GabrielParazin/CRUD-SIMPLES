@@ -1,0 +1,13 @@
+<h1>EDITAR PRODUTO</h1>
+    
+    <form method="post" action="/produtos/editar/<%= produtos.id %>">
+        <div class="container">
+            <h1><%= produtos.nome %></h1>
+            <h1><%= produtos.preco %></h1>
+            <input type="text" name="nome" placeholder="Qual novo produto?">
+            <input type="text" name="preco" placeholder="Qual novo valor?">
+            <button type="submit">Atualizar produtos</button>
+        </div>       
+    </form>
+
+    <a href="/">Voltar para pagina inicial</a>
